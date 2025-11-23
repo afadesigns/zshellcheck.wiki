@@ -4,3 +4,4 @@
 * [[Contributing]]
 * [[Code of Conduct]]
 * [[Roadmap]]
+* [[Labels]]

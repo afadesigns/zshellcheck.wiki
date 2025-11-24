@@ -2,7 +2,6 @@
 
 * [[Home]]
 * [[Getting Started]]
-* [[Comparison to ShellCheck]]
 * [[Contributing]]
 * [[Code_of_Conduct]]
 * [[Roadmap]]

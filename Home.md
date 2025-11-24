@@ -25,11 +25,15 @@ ZShellCheck draws significant inspiration from the esteemed `ShellCheck` project
 
 ## Installation
 
-### From Source
+### From Go Modules
+
+To install `zshellcheck`, ensure you have Go (version 1.18 or higher) installed, then run:
 
 ```bash
 go install github.com/afadesigns/zshellcheck/cmd/zshellcheck@latest
 ```
+
+This will install the `zshellcheck` executable into your `$GOPATH/bin` directory. Make sure `$GOPATH/bin` is in your system's `PATH`.
 
 ### Pre-commit Hook
 
@@ -42,27 +46,54 @@ Integrate ZShellCheck into your Git workflow by adding this to your `.pre-commit
     -   id: zshellcheck
 ```
 
+## Building from Source
+
+For developers who want to build `zshellcheck` from its source code:
+
+1.  Clone the repository:
+    ```bash
+    git clone https://github.com/afadesigns/zshellcheck.git
+    cd zshellcheck
+    ```
+2.  Build the executable:
+    ```bash
+    go build -o zshellcheck cmd/zshellcheck/main.go
+    ```
+    This will create an executable named `zshellcheck` in your current directory.
+
 ## Usage
 
-Run ZShellCheck against your Zsh code:
+Run ZShellCheck against your Zsh code. You can specify one or more files, or a directory to check recursively.
 
 ```bash
-zshellcheck [flags] <file1.zsh> [file2.zsh]...
+# Check a single file
+zshellcheck myscript.zsh
+
+# Check multiple files
+zshellcheck script1.zsh script2.zsh
+
+# Check a directory recursively
+zshellcheck ./path/to/my/scripts
 ```
 
 **Flags:**
-- `-format [text|json]`: Specify the output format for violations (default: "text").
+-   `-format [text|json]`: Specify the output format for violations (default: `"text"`).
+    ```bash
+    zshellcheck -format json myscript.zsh
+    ```
+
+## Configuration
+
+Tailor ZShellCheck to your project's needs by creating a `.zshellcheckrc` file in your project root. This YAML file allows you to enable or disable specific Katas (checks) that might not be relevant to your project or team's coding style.
+
+Example `.zshellcheckrc` to disable specific Katas:
+
+```yaml
+disabled_katas:
+  - ZC1005 # Example: Disable 'Avoid using deprecated 'command foo' syntax'
+  - ZC1011 # Example: Disable 'Prefer `local` over `typeset` for local variables'
+```
 
 ## Implemented Checks (Katas)
 
 For a complete and navigable list of all implemented checks, including detailed descriptions, bad/good examples, and configuration options, please refer to the **"Katas (Checks)" section in the sidebar**. This structured approach ensures efficient browsing without endless scrolling.
-
-## Configuration
-
-Tailor ZShellCheck to your project by creating a `.zshellcheckrc` file in your project root:
-
-```yaml
-disabled_katas:
-  - ZC1005
-  - ZC1011
-```

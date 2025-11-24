@@ -25,11 +25,11 @@ ZShellCheck draws significant inspiration from the esteemed `ShellCheck` project
 
 ## Installation & Usage
 
-For detailed instructions on how to install and use `zshellcheck`, please refer to the [[Getting Started]] page.
+For detailed instructions on how to install and use `zshellcheck`, please refer to the [[Introduction]] page.
 
 ## Implemented Checks (Katas)
 
-For a complete and navigable list of all implemented checks, including detailed descriptions, bad/good examples, and configuration options, please refer to the [[Katas/ZC1000-ZC1099/Index | Foundational Zsh Checks]] page.
+For a complete and navigable list of all implemented checks, including detailed descriptions, bad/good examples, and configuration options, please refer to the [[Katas | All Katas]] page.
 
 ## Configuration
 

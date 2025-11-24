@@ -1,12 +1,13 @@
 # ZShellCheck Wiki
 
-* [[Home]]
-* [[Getting Started]]
+* [[Wiki]]
+* [[Introduction]]
 * [[Contributing]]
-* [[Code_of_Conduct]]
+* [[Guidelines]]
 * [[Roadmap]]
 * [[Labels]]
+* [[Security]]
 
 ## Katas (Checks)
 
-* [[Katas/ZC1000-ZC1099/Index | ZC1000-ZC1099: Foundational Zsh Checks]]
+* [[Katas | All Katas]]

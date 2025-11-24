@@ -1,4 +1,4 @@
-# Getting Started with ZShellCheck
+# Introduction to ZShellCheck
 
 This guide will walk you through the essential steps to get ZShellCheck up and running, allowing you to start analyzing your Zsh code for quality and best practices.
 
@@ -109,6 +109,6 @@ Any Katas listed under `disabled_katas` will be skipped by ZShellCheck when anal
 
 ## What's Next?
 
-*   Explore the [[Katas/ZC1000-ZC1099/Index | Foundational Zsh Checks]] page to understand the types of issues ZShellCheck identifies.
+*   Explore the [[Katas | All Katas]] page to understand the types of issues ZShellCheck identifies.
 *   Learn how to [Contribute](/Contributing) by adding new Katas or improving the parser.
 *   Dive deeper into the project's vision on the [Roadmap](/Roadmap).

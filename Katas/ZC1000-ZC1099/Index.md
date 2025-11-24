@@ -20,7 +20,6 @@ Click on any Kata ID below for a comprehensive explanation, including bad and go
 *   [[Katas/ZC1000-ZC1099/ZC1017 | ZC1017]]: `Use print -r to print strings literally`
 *   [[Katas/ZC1000-ZC1099/ZC1018 | ZC1018]]: `Use ((...)) for C-style arithmetic instead of expr`
 *   [[Katas/ZC1000-ZC1099/ZC1021 | ZC1021]]: `Use symbolic permissions with chmod instead of octal`
-*   [[Katas/ZC1000-ZC1099/ZC1022 | ZC1022]]: `Use $((...))` for arithmetic expansion`
 *   [[Katas/ZC1000-ZC1099/ZC1023 | ZC1023]]: `Use $((...))` for arithmetic expansion`
 *   [[Katas/ZC1000-ZC1099/ZC1024 | ZC1024]]: `Use $((...))` for arithmetic expansion`
 *   [[Katas/ZC1000-ZC1099/ZC1025 | ZC1025]]: `Use $((...))` for arithmetic expansion`

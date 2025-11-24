@@ -1,10 +1,10 @@
 # ZShellCheck Wiki
 
-* [[ZShellCheck]]
+* [[Home]]
 * [[Getting Started]]
 * [[Comparison to ShellCheck]]
 * [[Contributing]]
-* [[Code of Conduct]]
+* [[Code_of_Conduct]]
 * [[Roadmap]]
 * [[Labels]]
 

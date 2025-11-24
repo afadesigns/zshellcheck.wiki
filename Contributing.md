@@ -40,7 +40,7 @@ We follow a strict Pull Request (PR) workflow to ensure code quality and maintai
 
 ## Documentation
 
-For comprehensive documentation, including detailed usage, configuration, and a full list of implemented Katas, please refer to the [[Katas | All Katas]] page.
+For comprehensive documentation, including detailed usage, configuration, and a full list of implemented Katas, please refer to the [[Katas/ZC1000-ZC1099/Index | Foundational Zsh Checks]] page.
 
 ## Coding Style
 

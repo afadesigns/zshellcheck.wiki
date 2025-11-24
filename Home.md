@@ -29,7 +29,7 @@ For detailed instructions on how to install and use `zshellcheck`, please refer 
 
 ## Implemented Checks (Katas)
 
-For a complete and navigable list of all implemented checks, including detailed descriptions, bad/good examples, and configuration options, please refer to the [[Katas | All Katas]] page.
+For a complete and navigable list of all implemented checks, including detailed descriptions, bad/good examples, and configuration options, please refer to the [[Katas/ZC1000-ZC1099/Index | Foundational Zsh Checks]] page.
 
 ## Configuration
 

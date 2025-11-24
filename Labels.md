@@ -4,17 +4,17 @@ We use a specific set of labels to categorize issues and pull requests, helping 
 
 | Label | Description |
 | :--- | :--- |
-| **`feat`** | New features or enhancements (e.g., adding a new Kata). |
+| **`feat`** | New features or significant enhancements. |
 | **`fix`** | Bug fixes. |
 | **`docs`** | Documentation changes or improvements. |
-| **`ci`** | Changes to CI/CD configuration or workflows. |
+| **`ci`** | Updates to CI/CD configurations or workflows. |
 | **`deps`** | Dependency updates. |
-| **`refactor`** | Code refactoring without changing behavior. |
-| **`test`** | Adding or correcting tests. |
-| **`chore`** | Routine maintenance tasks (e.g., updating build scripts). |
-| **`starter`** | Good tasks for newcomers to the project. |
-| **`help`** | Extra attention or assistance is needed. |
-| **`question`** | Further information is requested. |
-| **`nofix`** | The issue or request will not be worked on. |
-| **`duplicate`** | This issue or PR already exists. |
+| **`refactor`** | Code restructuring without behavior changes. |
+| **`test`** | Additions or corrections to tests. |
+| **`chore`** | Routine maintenance tasks (e.g., updating build scripts, `.gitignore`). |
+| **`starter`** | Good entry-level tasks for new contributors. |
+| **`help`** | Requires extra attention or assistance. |
+| **`question`** | Seeking further information or clarification. |
+| **`nofix`** | The issue or request will not be addressed. |
+| **`duplicate`** | This issue or PR is a duplicate. |
 | **`invalid`** | The issue or PR is invalid or not applicable. |

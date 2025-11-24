@@ -1,15 +1,17 @@
 # ZShellCheck
 
-ZShellCheck is a **unique static analysis suite for Zsh scripts**, aiming to be the **Zsh equivalent of ShellCheck for Bash**. It goes beyond basic linting to include features like **automatic fixes, formatting, and more**, providing a comprehensive solution for Zsh script quality.
+ZShellCheck is the **definitive static analysis and development suite for Zsh scripts**, engineered to be the **comprehensive Zsh equivalent of ShellCheck for Bash**. Moving beyond conventional linting, ZShellCheck offers a robust set of tools including **intelligent automatic fixes, advanced formatting capabilities, and deep code analysis**, providing a world-class solution for maintaining impeccable Zsh script quality, performance, and reliability.
 
-It parses Zsh scripts into an Abstract Syntax Tree (AST) and runs a series of checks ("Katas") to identify issues.
+By parsing Zsh scripts into an Abstract Syntax Tree (AST) and applying a meticulously curated series of checks ("Katas"), ZShellCheck precisely identifies and addresses a wide spectrum of issues, from syntax errors and portability concerns to performance bottlenecks and adherence to best practices.
 
 ## Features
 
-*   **Zsh-Specific Parsing:** Handles Zsh constructs like `[[ ... ]]`, `(( ... ))`, arrays, associative arrays, and modifiers.
-*   **Extensible Katas:** Rules are implemented as independent "Katas" that can be easily added or disabled.
-*   **Configurable:** Disable specific checks via `.zshellcheckrc` configuration file.
-*   **Integration Ready:** Designed to work with `pre-commit` and CI pipelines.
+*   **Zsh-Native Parsing:** Full understanding and handling of Zsh's unique constructs, including `[[ ... ]]`, `(( ... ))`, advanced arrays, associative arrays, and parameter expansion modifiers.
+*   **Extensible Katas:** A modular system where rules are implemented as independent "Katas," allowing for easy expansion, customization, and precise control over checks.
+*   **Highly Configurable:** Tailor ZShellCheck's behavior to your project's needs by enabling or disabling specific checks via a flexible `.zshellcheckrc` configuration file.
+*   **Seamless Integration:** Designed for effortless integration into modern development workflows, supporting `pre-commit` hooks and continuous integration (CI) pipelines to enforce quality at every stage.
+*   **Automated Fixes (Planned):** Future versions will include capabilities for automatically resolving common issues, streamlining code maintenance.
+*   **Code Formatting (Planned):** Upcoming features will provide built-in Zsh script formatting to ensure consistent style across your codebase.
 
 ## Installation
 
@@ -21,27 +23,29 @@ go install github.com/afadesigns/zshellcheck/cmd/zshellcheck@latest
 
 ### Pre-commit Hook
 
-Add this to your `.pre-commit-config.yaml`:
+Integrate ZShellCheck into your Git workflow by adding this to your `.pre-commit-config.yaml`:
 
 ```yaml
 -   repo: https://github.com/afadesigns/zshellcheck
-    rev: main # or specific tag
+    rev: main # or specific tag for stability
     hooks:
     -   id: zshellcheck
 ```
 
 ## Usage
 
+Run ZShellCheck against your Zsh script files:
+
 ```bash
 zshellcheck [flags] <file1.zsh> [file2.zsh]...
 ```
 
 **Flags:**
-- `-format [text|json]`: Output format (default: "text").
+- `-format [text|json]`: Specify the output format for violations (default: "text").
 
 ## Implemented Checks (Katas)
 
-The following checks are currently implemented in ZShellCheck:
+The following meticulously crafted checks are currently implemented in ZShellCheck:
 
 | ID | Title |
 | :--- | :--- |
@@ -119,7 +123,7 @@ The following checks are currently implemented in ZShellCheck:
 
 ## Configuration
 
-Create a `.zshellcheckrc` file in your project root:
+Tailor ZShellCheck to your project by creating a `.zshellcheckrc` file in your project root:
 
 ```yaml
 disabled_katas:

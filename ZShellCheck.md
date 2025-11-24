@@ -1,17 +1,21 @@
 # ZShellCheck
 
-ZShellCheck is the **definitive static analysis and development suite for Zsh scripts**, engineered to be the **comprehensive Zsh equivalent of ShellCheck for Bash**. Moving beyond conventional linting, ZShellCheck offers a robust set of tools including **intelligent automatic fixes, advanced formatting capabilities, and deep code analysis**, providing a world-class solution for maintaining impeccable Zsh script quality, performance, and reliability.
+ZShellCheck is the **definitive static analysis and development suite for the entire Zsh ecosystem**, engineered to be the **comprehensive Zsh equivalent of ShellCheck for Bash**. Moving beyond conventional linting, ZShellCheck offers a robust set of tools including **intelligent automatic fixes, advanced formatting capabilities, and deep code analysis**, providing a world-class solution for maintaining impeccable Zsh script, function, and configuration quality, performance, and reliability.
 
-By parsing Zsh scripts into an Abstract Syntax Tree (AST) and applying a meticulously curated series of checks ("Katas"), ZShellCheck precisely identifies and addresses a wide spectrum of issues, from syntax errors and portability concerns to performance bottlenecks and adherence to best practices.
+By parsing Zsh code (scripts, functions, `.zshrc` files) into an Abstract Syntax Tree (AST) and applying a meticulously curated series of checks ("Katas"), ZShellCheck precisely identifies and addresses a wide spectrum of issues, from syntax errors and portability concerns to performance bottlenecks and adherence to best practices.
+
+## Inspiration
+
+ZShellCheck draws significant inspiration from the esteemed `ShellCheck` project, a powerful static analysis tool for `sh`/`bash` scripts. While `ZShellCheck` is an independent development with a native focus on Zsh's unique syntax and semantics, `ShellCheck`'s commitment to improving shell script quality served as a guiding principle in our mission to provide an equally robust and tailored solution for the Zsh community.
 
 ## Features
 
-*   **Zsh-Native Parsing:** Full understanding and handling of Zsh's unique constructs, including `[[ ... ]]`, `(( ... ))`, advanced arrays, associative arrays, and parameter expansion modifiers.
+*   **Zsh-Native Parsing:** Full understanding and handling of Zsh's unique constructs, including `[[ ... ]]`, `(( ... ))`, advanced arrays, associative arrays, and parameter expansion modifiers, applicable across scripts, functions, and configuration files.
 *   **Extensible Katas:** A modular system where rules are implemented as independent "Katas," allowing for easy expansion, customization, and precise control over checks.
 *   **Highly Configurable:** Tailor ZShellCheck's behavior to your project's needs by enabling or disabling specific checks via a flexible `.zshellcheckrc` configuration file.
 *   **Seamless Integration:** Designed for effortless integration into modern development workflows, supporting `pre-commit` hooks and continuous integration (CI) pipelines to enforce quality at every stage.
 *   **Automated Fixes (Planned):** Future versions will include capabilities for automatically resolving common issues, streamlining code maintenance.
-*   **Code Formatting (Planned):** Upcoming features will provide built-in Zsh script formatting to ensure consistent style across your codebase.
+*   **Code Formatting (Planned):** Upcoming features will provide built-in Zsh script and configuration formatting to ensure consistent style across your codebase.
 
 ## Installation
 
@@ -34,7 +38,7 @@ Integrate ZShellCheck into your Git workflow by adding this to your `.pre-commit
 
 ## Usage
 
-Run ZShellCheck against your Zsh script files:
+Run ZShellCheck against your Zsh code:
 
 ```bash
 zshellcheck [flags] <file1.zsh> [file2.zsh]...

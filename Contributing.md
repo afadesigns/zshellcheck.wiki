@@ -29,15 +29,18 @@ We follow a strict Pull Request (PR) workflow to ensure code quality and maintai
     ```bash
     git push origin your-branch-name
     ```
-6.  **Create Pull Request**: Go to GitHub to create a Pull Request from your branch to `main`.
+6.  **Create Pull Request**: Use the GitHub CLI to create a Pull Request from your branch to `main`.
+    ```bash
+    gh pr create --title "feat: Your feature title" --body "A detailed description of your changes." --base main
+    ```
     *   Provide a clear title and body explaining the *why* and *what* of your changes.
     *   Link any relevant issues (e.g., `Closes #123`, `Fixes #45`).
-    *   **Labels**: Apply [appropriate labels](https://github.com/afadesigns/zshellcheck/wiki/Labels) to your PR.
+    *   **Labels**: Apply [appropriate labels](/Labels) to your PR.
 7.  **Review & Merge**: Address any review comments. Once approved and all CI checks pass, an administrator will merge the PR. We use squash merges to maintain a clean Git history.
 
 ## Documentation
 
-For comprehensive documentation, including detailed usage, configuration, and a full list of implemented Katas, please visit the [GitHub Wiki](https://github.com/afadesigns/zshellcheck/wiki).
+For comprehensive documentation, including detailed usage, configuration, and a full list of implemented Katas, please refer to the [[Katas | All Katas]] page.
 
 ## Coding Style
 
@@ -45,6 +48,15 @@ For comprehensive documentation, including detailed usage, configuration, and a 
 *   We follow the standard Go coding conventions.
 *   Please ensure that your code is well-documented and easy to understand.
 
+### Running Linters and Formatters
+
+Before submitting a Pull Request, please ensure your code passes all linting and formatting checks:
+
+```bash
+go fmt ./...       # Format Go code
+go vet ./...       # Run Go vet (static analysis)
+golangci-lint run  # Run golangci-lint (if installed)
+```
 
 ## Adding a New Kata
 

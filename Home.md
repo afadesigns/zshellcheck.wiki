@@ -23,39 +23,13 @@ ZShellCheck draws significant inspiration from the esteemed `ShellCheck` project
 *   **Automated Fixes (Planned):** Future versions will include capabilities for automatically resolving common issues, streamlining code maintenance.
 *   **Code Formatting (Planned):** Upcoming features will provide built-in Zsh script and configuration formatting to ensure consistent style across your codebase.
 
-## Installation
+## Installation & Usage
 
-### From Source
-
-```bash
-go install github.com/afadesigns/zshellcheck/cmd/zshellcheck@latest
-```
-
-### Pre-commit Hook
-
-Integrate ZShellCheck into your Git workflow by adding this to your `.pre-commit-config.yaml`:
-
-```yaml
--   repo: https://github.com/afadesigns/zshellcheck
-    rev: main # or specific tag for stability
-    hooks:
-    -   id: zshellcheck
-```
-
-## Usage
-
-Run ZShellCheck against your Zsh code:
-
-```bash
-zshellcheck [flags] <file1.zsh> [file2.zsh]...
-```
-
-**Flags:**
-- `-format [text|json]`: Specify the output format for violations (default: "text").
+For detailed instructions on how to install and use `zshellcheck`, please refer to the [[Getting Started]] page.
 
 ## Implemented Checks (Katas)
 
-For a complete and navigable list of all implemented checks, including detailed descriptions, bad/good examples, and configuration options, please refer to the **"Katas (Checks)" section in the sidebar**. This structured approach ensures efficient browsing without endless scrolling.
+For a complete and navigable list of all implemented checks, including detailed descriptions, bad/good examples, and configuration options, please refer to the [[Katas | All Katas]] page.
 
 ## Configuration
 

@@ -6,15 +6,30 @@ This guide will walk you through the essential steps to get ZShellCheck up and r
 
 ZShellCheck is written in Go and can be easily installed from source if you have a Go development environment configured.
 
-### From Source
+### From Go Modules
 
-Ensure you have Go (version 1.23 or higher recommended) installed. Then, run:
+To install `zshellcheck`, ensure you have Go (version 1.18 or higher) installed, then run:
 
 ```bash
 go install github.com/afadesigns/zshellcheck/cmd/zshellcheck@latest
 ```
 
-This command will download the `zshellcheck` source, compile it, and place the executable in your Go binary path (typically `$GOPATH/bin` or `$HOME/go/bin`), which should be in your system's `PATH`.
+This will install the `zshellcheck` executable into your `$GOPATH/bin` directory. Make sure `$GOPATH/bin` is in your system's `PATH`.
+
+### Building from Source
+
+For developers who want to build `zshellcheck` from its source code:
+
+1.  Clone the repository:
+    ```bash
+    git clone https://github.com/afadesigns/zshellcheck.git
+    cd zshellcheck
+    ```
+2.  Build the executable:
+    ```bash
+    go build -o zshellcheck cmd/zshellcheck/main.go
+    ```
+    This will create an executable named `zshellcheck` in your current directory.
 
 ### Pre-commit Hook (Recommended)
 
@@ -31,12 +46,12 @@ To integrate ZShellCheck seamlessly into your development workflow and ensure co
     ```yaml
     # .pre-commit-config.yaml
     -   repo: https://github.com/afadesigns/zshellcheck
-        rev: main # Use a specific tag for stability, e.g., v0.0.73
+        rev: v0.0.93 # Always use a specific release tag for stability, e.g., v0.0.93
         hooks:
         -   id: zshellcheck
     ```
     *   **`repo`**: Points to the ZShellCheck GitHub repository.
-    *   **`rev`**: Specifies the version or branch of ZShellCheck to use. It's highly recommended to use a [specific release tag](https://github.com/afadesigns/zshellcheck/releases) for stability.
+    *   **`rev`**: Specifies the exact [release tag](https://github.com/afadesigns/zshellcheck/releases) of ZShellCheck to use. **It is highly recommended to use a specific release tag (e.g., `v0.0.93`) for stability and reproducible builds.** Avoid `main` or `master` for production use.
     *   **`id`**: Refers to the `zshellcheck` hook defined within the repository.
 
 3.  **Install the Hook**: From your project root, install the `pre-commit` hooks:
@@ -47,14 +62,19 @@ To integrate ZShellCheck seamlessly into your development workflow and ensure co
 
 ## 2. Basic Usage
 
-After installation, you can run ZShellCheck against your Zsh code files from your terminal.
+After installation, you can run ZShellCheck against your Zsh code files from your terminal. You can specify one or more files, or a directory to check recursively.
 
 ### Analyzing Files
 
-To analyze one or more Zsh script files, simply provide their paths:
-
 ```bash
-zshellcheck my_script.zsh another_script.zsh
+# Analyze a single file
+zshellcheck my_script.zsh
+
+# Analyze multiple files
+zshellcheck script1.zsh another_script.zsh
+
+# Analyze a directory recursively
+zshellcheck ./path/to/my/scripts
 ```
 
 ZShellCheck will output any identified violations directly to your terminal.
@@ -89,6 +109,6 @@ Any Katas listed under `disabled_katas` will be skipped by ZShellCheck when anal
 
 ## What's Next?
 
-*   Explore the [Implemented Checks (Katas)](/ZShellCheck) to understand the types of issues ZShellCheck identifies.
+*   Explore the [[Katas | All Katas]] page to understand the types of issues ZShellCheck identifies.
 *   Learn how to [Contribute](/Contributing) by adding new Katas or improving the parser.
 *   Dive deeper into the project's vision on the [Roadmap](/Roadmap).

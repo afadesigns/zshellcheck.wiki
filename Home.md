@@ -8,9 +8,7 @@
  ##mmmm "mmm#" #   #  "#mm"    "mm    "mm   "mmm" #   #  "#mm"  "#mm"  #  "m
 ```
 
-ZShellCheck is the **definitive static analysis and development suite for the entire Zsh ecosystem**, meticulously engineered as the comprehensive Zsh equivalent of ShellCheck for Bash, uniquely offering intelligent automatic fixes, advanced formatting capabilities, and deep code analysis for unparalleled Zsh script, function, and configuration quality, performance, and reliability.
-
-By parsing Zsh code (scripts, functions, `.zshrc` files) into an Abstract Syntax Tree (AST) and applying a meticulously curated series of checks ("Katas"), ZShellCheck precisely identifies and addresses a wide spectrum of issues, from syntax errors and portability concerns to performance bottlenecks and adherence to best practices.
+ZShellCheck is the definitive static analysis and comprehensive development suite for the entire Zsh ecosystem, meticulously engineered as the full Zsh equivalent of ShellCheck for Bash, uniquely offering intelligent automatic fixes, advanced formatting capabilities, and deep code analysis to deliver unparalleled quality, performance, and reliability for Zsh scripts, functions, and configurations.
 
 ## Inspiration
 
